@@ -1,0 +1,10 @@
+# 第一步：最小依赖（仅用于API测试）
+# 修正版本，兼容性更好
+
+openai>=1.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+loguru>=0.7.0
+requests>=2.31.0
+tenacity>=8.0.0

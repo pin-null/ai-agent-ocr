@@ -1,0 +1,10 @@
+# 第一步：API测试所需的最小依赖
+# 这些依赖已经通过镜像源成功安装
+
+openai>=1.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+loguru>=0.7.0
+requests>=2.31.0
+tenacity>=8.0.0
